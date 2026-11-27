@@ -2,7 +2,7 @@
 
 ### Live Demo
 
-You can view the live project at: **[https://cloudsite.jaron-s.com](https://www.google.com/search?q=https://cloudsite.jaron-s.com)**
+You can view the live project at: **[https://cloudsite.jaron-s.com](https://cloudsite.jaron-s.com)**
 
 ### 1\. Project Summary
 
